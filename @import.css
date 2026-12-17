@@ -177,7 +177,7 @@ a {
 /*https://cdn.discordapp.com/attachments/785234774427959349/818683453653647400/yukilogored.png*/
 
 #mainLogo {
-    content: url(https://web.archive.org/web/20210417214957im_/https://i.imgur.com/WgkzcKF.png);
+    content: url(https://i.imgur.com/WgkzcKF.png);
     height: 180px;
     filter: drop-shadow(2px 2px 0px var(--bg-color)) drop-shadow(-2px -2px 0px var(--bg-color)) drop-shadow(2px -2px 0px var(--bg-color)) drop-shadow(-2px 2px 0px var(--bg-color)) drop-shadow(4px 4px 0px var(--bg-color));
     margin-top: 00px;
@@ -473,7 +473,7 @@ input:checked+.sliderSml {
     display: block;
     width: 100%;
     height: 100%;
-    background-image: url(https://web.archive.org/web/20210417214957im_/https://media.discordapp.net/attachments/785234774427959349/818707568758882325/YUKI_BITCH_JPEG3.png);
+    background-image: url(https://media.discordapp.net/attachments/785234774427959349/818707568758882325/YUKI_BITCH_JPEG3.png?ex=6b256497&is=6b241317&hm=ea061112eaff56ad9059157d273f1fea714024119469b383b546664396a48d6e&format=webp&quality=lossless&width=1024&height=877);
     background-size: 480px;
     background-repeat: no-repeat;
     background-position: right calc(100% - 20px);
@@ -1337,7 +1337,7 @@ input[type=color] {
 
 #bottomLeftHolder::before {
     content: " ";
-    background: url(https://web.archive.org/web/20210417214957im_/https://media.discordapp.net/attachments/785234774427959349/818944416994558052/yuki_bitch1.png);
+    background: url(https://media.discordapp.net/attachments/785234774427959349/818944416994558052/yuki_bitch1.png?ex=6b24efac&is=6b239e2c&hm=f4b9854e60bfe133c224cb3c037ec2a80262cba331aa55b28ad08ff5045b74e7&format=webp&quality=lossless&width=658&height=768);
     background-size: 640px;
     background-position-x: center;
     background-position-y: top;
